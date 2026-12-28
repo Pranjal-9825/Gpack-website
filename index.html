@@ -1,0 +1,1159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Search Console Verification -->
+    <meta name="google-site-verification" content="ShQmdKJ4h0WnAgZ_bkMbGJzJTh5QR-cI3Y8Jek-6iIo" />
+
+    <title>Gpack | Corporate Gifting</title>
+
+    <meta name="description"
+        content="Discover premium corporate gifts, customized gift hampers and personalized gifting solutions with Giftora. Make every occasion memorable.">
+
+    <meta name="robots" content="index, follow">
+
+    <link rel="canonical" href="https://gpack-g.com/HTML/index.html">
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            color: #2b2024;
+            background: #fffaf8;
+        }
+
+        .navbar {
+            background: rgba(255, 250, 248, 0.96);
+            box-shadow: 0 2px 18px rgba(0, 0, 0, 0.06);
+        }
+
+        .navbar-brand {
+            font-family: 'Playfair Display', serif;
+            font-size: 28px;
+            font-weight: 700;
+            color: #8e3f5b !important;
+        }
+
+        .nav-link {
+            color: #35262b !important;
+            font-weight: 500;
+            margin: 0 7px;
+        }
+
+        .nav-link:hover {
+            color: #b75d78 !important;
+        }
+
+        .quote-btn {
+            background: #a64f6c;
+            color: white;
+            border-radius: 30px;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .quote-btn:hover {
+            background: #843c55;
+            color: white;
+        }
+
+        .hero {
+            display: block;
+            width: 100%;
+            height: 650px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        #gpackHero {
+            width: 100%;
+            height: 100%;
+        }
+
+        #gpackHero .carousel-inner,
+        #gpackHero .carousel-item {
+            width: 100%;
+            height: 650px;
+        }
+
+        #gpackHero .carousel-item {
+            background-position: center;
+            background-size: cover;
+            background-repeat: no-repeat;
+        }
+
+        #gpackHero .carousel-item::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(90deg,
+                    rgba(40, 20, 28, .78),
+                    rgba(40, 20, 28, .18));
+        }
+
+        #gpackHero .container {
+            position: relative;
+            z-index: 2;
+            height: 100%;
+            display: flex;
+            align-items: center;
+        }
+
+        .hero-content {
+            color: white;
+            max-width: 650px;
+            width: 100%;
+        }
+
+        .hero-content .small-title {
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            font-size: 14px;
+            color: #ffd9e4;
+            font-weight: 600;
+        }
+
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(45px, 6vw, 78px);
+            line-height: 1.05;
+            margin: 15px 0;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.8;
+            color: #f8e9ed;
+        }
+
+        .hero-buttons a {
+            display: inline-block;
+            margin-right: 12px;
+            margin-top: 15px;
+            padding: 13px 26px;
+            border-radius: 30px;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .btn-main {
+            background: #d47a98;
+            color: white;
+        }
+
+        .btn-main:hover {
+            background: #b75d78;
+            color: white;
+        }
+
+        .btn-outline {
+            border: 1px solid white;
+            color: white;
+        }
+
+        .btn-outline:hover {
+            background: white;
+            color: #5b3441;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 42px;
+            font-weight: 700;
+        }
+
+        .section-subtitle {
+            max-width: 650px;
+            margin: 0 auto;
+            color: #77686d;
+        }
+
+        .category-card {
+            border: 0;
+            overflow: hidden;
+            border-radius: 18px;
+            background: white;
+            box-shadow: 0 8px 30px rgba(73, 39, 50, .08);
+            transition: .3s;
+        }
+
+        .category-card:hover {
+            transform: translateY(-7px);
+        }
+
+        .category-card img {
+            height: 230px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .category-card h5 {
+            font-family: 'Playfair Display', serif;
+            font-size: 23px;
+            margin: 0;
+        }
+
+        .product-card {
+            border: 0;
+            border-radius: 18px;
+            overflow: hidden;
+            background: white;
+            box-shadow: 0 8px 30px rgba(73, 39, 50, .08);
+            height: 100%;
+        }
+
+        .product-card img {
+            height: 270px;
+            width: 100%;
+            object-fit: cover;
+        }
+
+        .product-card .price {
+            color: #a64f6c;
+            font-weight: 600;
+            font-size: 18px;
+        }
+
+        .product-btn {
+            border: 1px solid #a64f6c;
+            color: #a64f6c;
+            border-radius: 25px;
+            padding: 8px 18px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .product-btn:hover {
+            background: #a64f6c;
+            color: white;
+        }
+
+        .about-box {
+            background: #f5e7ea;
+            border-radius: 25px;
+            padding: 55px;
+        }
+
+        .why-card {
+            background: white;
+            border-radius: 18px;
+            padding: 30px 22px;
+            height: 100%;
+            box-shadow: 0 8px 25px rgba(73, 39, 50, .06);
+        }
+
+        .why-icon {
+            width: 55px;
+            height: 55px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #f3dce3;
+            font-size: 25px;
+            margin-bottom: 18px;
+        }
+
+        .cta {
+            background: linear-gradient(135deg, #5b2b39, #8e3f5b);
+            color: white;
+            padding: 90px 20px;
+        }
+
+        footer {
+            background: #291d21;
+            color: #cfc0c4;
+        }
+
+        footer h4 {
+            color: white;
+            font-family: 'Playfair Display', serif;
+        }
+
+        footer a {
+            color: #cfc0c4;
+            text-decoration: none;
+        }
+
+
+        footer a:hover {
+            color: white;
+        }
+
+        /* ===== RESPONSIVE HERO ===== */
+        @media (max-width: 768px) {
+
+            .hero,
+            #gpackHero .carousel-inner,
+            #gpackHero .carousel-item {
+                height: 580px;
+            }
+
+            .hero-content {
+                padding: 0 15px;
+            }
+
+            .hero h1 {
+                font-size: 45px;
+            }
+
+            .about-box {
+                padding: 30px;
+            }
+        }
+
+        /* ===== Gpack ROUNDED SEARCH BAR ===== */
+        .gpack-search {
+            position: relative;
+            width: 165px;
+            height: 34px;
+            display: flex;
+            align-items: center;
+            border: 1px solid #d8c5cb;
+            border-radius: 20px;
+            background: #fff;
+            overflow: hidden;
+        }
+
+        .gpack-search input {
+            width: 100%;
+            height: 100%;
+            border: none !important;
+            outline: none !important;
+            box-shadow: none !important;
+            background: transparent;
+            padding: 5px 30px 5px 12px;
+            font-family: 'Poppins', sans-serif;
+            font-size: 11px;
+        }
+
+        .gpack-search input:focus {
+            outline: none;
+            border: none;
+            box-shadow: none;
+        }
+
+        .gpack-search button {
+            position: absolute;
+            right: 7px;
+            top: 50%;
+            transform: translateY(-50%);
+            border: none;
+            background: transparent;
+            color: #8e3f5b;
+            padding: 0;
+            font-size: 13px;
+            cursor: pointer;
+        }
+
+
+        /* ===== TABLET RESPONSIVE ===== */
+        @media (max-width: 991px) {
+            .gpack-search {
+                width: 165px;
+                max-width: 100%;
+            }
+        }
+
+        /* ===== FLOATING SOCIAL BUTTONS ===== */
+        .floating-social {
+            position: fixed;
+            right: 22px;
+            bottom: 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 9999;
+        }
+
+        .social-btn {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #fff;
+            font-size: 27px;
+            text-decoration: none;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease;
+        }
+
+        .social-btn:hover {
+            transform: scale(1.1);
+            color: #fff;
+        }
+
+        .whatsapp-btn {
+            background: #25D366;
+        }
+
+        .instagram-btn {
+            background: #E1306C;
+        }
+
+
+        /* ===== BRANDS WE DEAL WITH ===== */
+
+        .brands-section {
+            background: #fffaf8;
+            padding: 15px 0 0;
+            overflow: hidden;
+        }
+
+        .brands-slider {
+            width: 100%;
+            overflow-x: auto;
+            overflow-y: hidden;
+            cursor: grab;
+            scrollbar-width: none;
+            -ms-overflow-style: none;
+            user-select: none;
+            touch-action: pan-y;
+            margin-bottom: 0;
+        }
+
+        .brands-slider::-webkit-scrollbar {
+            display: none;
+        }
+
+        .brands-slider:active {
+            cursor: grabbing;
+        }
+
+        .brands-track {
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            width: max-content;
+        }
+
+        .brand-item {
+            width: 175px;
+            height: 110px;
+            flex: 0 0 175px;
+            background: #fff;
+            border: 1px solid #f0e4e8;
+            border-radius: 14px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            box-shadow: 0 5px 18px rgba(73, 39, 50, 0.05);
+        }
+
+        .brand-item img {
+            max-width: 100%;
+            max-height: 75px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            pointer-events: none;
+        }
+
+        @media (max-width: 768px) {
+            .brands-section {
+                padding: 40px 0;
+            }
+
+            .brand-item {
+                width: 135px;
+                height: 90px;
+                flex-basis: 135px;
+            }
+
+            .brand-item img {
+                max-height: 65px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container py-2">
+
+            <a class="navbar-brand" href="index.html">
+                <img src="../Image/GpackLogo.webp" alt="Gpack Corporate Gifting" style="width:220px; height:auto;">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu"
+                aria-controls="menu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+
+
+
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="categories.html">Categories</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="bulk-gifting.html">Bulk Gifting</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+
+
+                    <!-- SEARCH BAR -->
+                    <li class="nav-item mx-lg-2 my-2 my-lg-0">
+                        <form class="giftora-search" action="products.html" method="get">
+                            <input type="search" name="search" placeholder="Search gifts..." aria-label="Search gifts">
+
+                            <button type="submit" aria-label="Search">
+                                <i class="bi bi-search"></i>
+                            </button>
+                        </form>
+                    </li>
+
+                    <li class="nav-item ms-lg-3 mt-3 mt-lg-0">
+                        <a class="quote-btn" href="contact.html">Get a Quote</a>
+                    </li>
+
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <!-- HERO SLIDER -->
+    <section class="hero">
+
+        <div id="gpackHero" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="3000">
+
+            <div class="carousel-inner">
+
+                <!-- SLIDE 1 -->
+                <div class="carousel-item active"
+                    style="background-image: url('../Image/Home/01-corporate-gift-hamper.jpg');">
+
+                    <div class="container h-100 d-flex align-items-center">
+                        <div class="hero-content">
+
+                            <div class="small-title">
+                                Thoughtfully crafted • Beautifully gifted
+                            </div>
+
+                            <h1>Make Every Gift Feel Extraordinary.</h1>
+
+                            <p>
+                                Premium gift boxes, hampers and customized packaging
+                                crafted to make birthdays, weddings, festivals and
+                                corporate moments truly memorable.
+                            </p>
+
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn-main">Explore Collection</a>
+                                <a href="#contact" class="btn-outline">Customize Your Gift</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 2 -->
+                <div class="carousel-item" style="background-image: url('../Image/Home/gpack-Slider1.jpg');">
+
+                    <div class="container h-100 d-flex align-items-center">
+                        <div class="hero-content">
+
+                            <div class="small-title">
+                                Elegance in every detail
+                            </div>
+
+                            <h1>Gifts That Speak Without Words.</h1>
+
+                            <p>
+                                Discover beautifully designed gift boxes that turn
+                                thoughtful gestures into unforgettable memories.
+                            </p>
+
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn-main">Explore Collection</a>
+                                <a href="#contact" class="btn-outline">Customize Your Gift</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 3 -->
+                <div class="carousel-item" style="background-image: url('../Image/Home/gpack-Slider2.jpg');">
+
+                    <div class="container h-100 d-flex align-items-center">
+                        <div class="hero-content">
+
+                            <div class="small-title">
+                                Thoughtful gifting • Lasting impressions
+                            </div>
+
+                            <h1>Make Every Celebration Special.</h1>
+
+                            <p>
+                                Beautifully curated hampers designed to bring joy
+                                to festivals, celebrations and special occasions.
+                            </p>
+
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn-main">Explore Collection</a>
+                                <a href="#contact" class="btn-outline">Customize Your Gift</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SLIDE 4 -->
+                <div class="carousel-item" style="background-image: url('../Image/Home/gpack-Slider3.jpg');">
+
+                    <div class="container h-100 d-flex align-items-center">
+                        <div class="hero-content">
+
+                            <div class="small-title">
+                                Made for moments that matter
+                            </div>
+
+                            <h1>Celebrate More With Thoughtful Gifts.</h1>
+
+                            <p>
+                                Explore unique gifting ideas and customized hampers
+                                crafted to make every occasion more meaningful.
+                            </p>
+
+                            <div class="hero-buttons">
+                                <a href="#products" class="btn-main">Explore Collection</a>
+                                <a href="#contact" class="btn-outline">Customize Your Gift</a>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Previous Button -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#gpackHero" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <!-- Next Button -->
+            <button class="carousel-control-next" type="button" data-bs-target="#gpackHero" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </section>
+
+    <!-- BRANDS WE DEAL WITH -->
+    <section class="brands-section">
+        <div class="container">
+            <div class="text-center mb-4">
+                <h6 class="section-title">Brands We Deal With</h6>
+            </div>
+
+            <div class="brands-slider" id="brandsSlider">
+                <div class="brands-track" id="brandsTrack">
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/crompton.png" alt="Crompton">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/philips.png" alt="Philips">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/milton.png" alt="Milton">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/borosil.png" alt="Borosil">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/prestige.png" alt="Prestige">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/portronics.png" alt="Portronics">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/swiss-military.png" alt="Swiss Military">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/pierre-cardin.png" alt="Pierre Cardin">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/suhana.png" alt="Suhana">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/mothers-recipe.png" alt="Mother's Recipe">
+                    </div>
+
+                    <div class="brand-item">
+                        <img src="../Image/Brands/bajaj.png" alt="Bajaj">
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORIES -->
+    <section id="categories" class="pt-1 pb-5">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <div class="text-uppercase small fw-semibold" style="letter-spacing:2px;color:#a64f6c;">
+                    Explore
+                </div>
+                <h6 class="section-title mt-2">Shop By Category</h6>
+                <p class="section-subtitle">
+                    Discover beautifully crafted gifting solutions for every occasion.
+                </p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card ">
+                        <img src="../Image/Home/02-premium-gift-box.jpg" alt="Premium gift box">
+                        <div class="p-4">
+                            <h5>Gift Boxes</h5>
+                            <p class="text-muted mb-0">Elegant boxes for special moments.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card">
+                        <img src="../Image/Home/07-luxury-gift-basket.jpg" alt="Luxury gift basket">
+                        <div class="p-4">
+                            <h5>Gift Hampers</h5>
+                            <p class="text-muted mb-0">Curated gifts made memorable.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card">
+                        <img src="../Image/Home/04-insulated-water-bottles.jpg" alt="Insulated water bottles">
+                        <div class="p-4">
+                            <h5>Corporate Gifts</h5>
+                            <p class="text-muted mb-0">Premium gifting for your brand.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="category-card">
+                        <img src="../Image/Home/08-eco-friendly-tote.jpg" alt="Eco-friendly gift tote">
+                        <div class="p-4">
+                            <h5>Wedding Gifts</h5>
+                            <p class="text-muted mb-0">Beautiful gifts for beautiful beginnings.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS -->
+    <section id="products" class="py-5" style="background:#f8eeee;">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <div class="text-uppercase small fw-semibold" style="letter-spacing:2px;color:#a64f6c;">Our collection
+                </div>
+                <h6 class="section-title mt-2">Featured Gifts</h6>
+                <p class="section-subtitle">Thoughtfully curated gifts for every occasion -
+
+                    Explore our collection of premium corporate gifts, personalized hampers and memorable gifting
+                    solutions.</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <img src="../Image/Home/03-office-stationery-gifts.jpg" alt="Office stationery gift set">
+                        <div class="p-4">
+                            <h5>Signature Gift Box</h5>
+                            <p class="text-muted">Premium handcrafted box.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">₹310</span>
+                                <a class="product-btn" href="#contact">Enquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <img src="../Image/Home/05-corporate-welcome-kit.jpg" alt="Corporate welcome kit">
+                        <div class="p-4">
+                            <h5>Luxury Hamper</h5>
+                            <p class="text-muted">A curated premium collection.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">₹750</span>
+                                <a class="product-btn" href="#contact">Enquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <img src="../Image/Home/10-executive-gift-set.jpg" alt="Executive gift set">
+                        <div class="p-4">
+                            <h5>Corporate Gift Set</h5>
+                            <p class="text-muted">Professional branded gifting.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">₹480</span>
+                                <a class="product-btn" href="#contact">Enquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="product-card">
+                        <img src="../Image/Home/11-festive-gift-hampers.jpg" alt="Festive gift hamper">
+                        <div class="p-4">
+                            <h5>Wedding Hamper</h5>
+                            <p class="text-muted">Elegant gifting for celebrations.</p>
+                            <div class="d-flex justify-content-between align-items-center">
+                                <span class="price">₹1,099</span>
+                                <a class="product-btn" href="#contact">Enquire</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="py-5">
+        <div class="container py-5">
+            <div class="about-box">
+                <div class="row align-items-center g-5">
+                    <div class="col-lg-6">
+                        <div class="text-uppercase small fw-semibold" style="letter-spacing:2px;color:#a64f6c;">About
+                            Giftora</div>
+                        <h2 class="section-title mt-2">Crafting moments, one beautiful box at a time.</h2>
+                        <p class="text-muted mt-3">
+                            We create thoughtfully designed gift boxes, hampers and
+                            customized packaging for people and brands who want to
+                            make their gifting experience unforgettable.
+                        </p>
+                        <a href="#contact" class="quote-btn d-inline-block mt-2">Work With Us</a>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <img class="img-fluid rounded-4" src="../Image/Home/09-premium-gift-bags.jpg"
+                            alt="Premium corporate gift bags">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY US -->
+    <section class="py-5" style="background:#fff;">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <div class="text-uppercase small fw-semibold" style="letter-spacing:2px;color:#a64f6c;">Why choose us
+                </div>
+                <h6 class="section-title mt-2">Made With Attention To Detail</h6>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">✦</div>
+                        <h5>Premium Quality</h5>
+                        <p class="text-muted mb-0">Quality materials and careful finishing in every creation.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">♡</div>
+                        <h5>Custom Designs</h5>
+                        <p class="text-muted mb-0">Create a gift around your occasion, theme and brand.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">◇</div>
+                        <h5>Bulk Orders</h5>
+                        <p class="text-muted mb-0">Flexible gifting solutions for events and businesses.</p>
+                    </div>
+                </div>
+
+                <div class="col-md-6 col-lg-3">
+                    <div class="why-card">
+                        <div class="why-icon">✓</div>
+                        <h5>Reliable Service</h5>
+                        <p class="text-muted mb-0">From concept to final packaging, we keep it simple.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" class="py-5" style="background:#f8eeee;">
+        <div class="container py-5">
+            <div class="text-center mb-5">
+                <div class="text-uppercase small fw-semibold" style="letter-spacing:2px;color:#a64f6c;">Our work</div>
+                <h6 class="section-title mt-2">A Glimpse Of Our Craft</h6>
+            </div>
+
+            <div class="row g-3">
+                <div class="col-md-6 col-lg-4">
+                    <img class="img-fluid rounded-4 w-100"
+                        src="https://images.unsplash.com/photo-1607344645866-009c320b63e0?auto=format&fit=crop&w=900&q=80"
+                        alt="Gift arrangement">
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <img class="img-fluid rounded-4 w-100" src="../Image/Home/06-recognition-award.jpg"
+                        alt="Corporate recognition award">
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <img class="img-fluid rounded-4 w-100" src="../Image/Home/12-premium-packaging.jpg"
+                        alt="Premium gift packaging">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta text-center">
+        <div class="container">
+            <h6 class="section-title text-white">Have A Gift Idea In Mind?</h6>
+            <p class="lead mt-3">Let's turn your idea into a beautifully crafted gift.</p>
+            <a href="contact.html"
+                class="btn-main d-inline-block mt-3 px-4 py-3 rounded-pill text-decoration-none">Start A
+                Conversation</a>
+        </div>
+    </section>
+
+
+    <!-- CONTACT CTA -->
+    <section id="contact" class="py-5">
+        <div class="container py-5">
+            <div class="text-center">
+                <div class="text-uppercase small fw-semibold" style="letter-spacing:2px;color:#a64f6c;">
+                    Get in touch
+                </div>
+
+                <h6 class="section-title mt-2">
+                    Let's Create Something Special
+                </h6>
+
+                <p class="section-subtitle mt-3">
+                    Have a corporate gifting requirement?
+                    Contact our team and let us create memorable gifts
+                    for your business and special occasions.
+                </p>
+
+                <a href="contact.html" class="quote-btn d-inline-block mt-4 px-4 py-3">
+                    <i class="bi bi-envelope-fill me-2"></i>
+                    Send an Enquiry
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer class="pt-5 pb-3">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-5">
+
+                    <img src="../Image/GpackLogo.webp" alt="Gpack Corporate Gifting"
+                        style="width:320px; max-width:100%; height:auto;">
+
+                    <p class="mt-3">
+                        Premium gift boxes, hampers and customized gifting
+                        solutions crafted with care.
+                    </p>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white">Explore</h5>
+                    <p><a href="#">Home</a></p>
+                    <p><a href="#products">Products</a></p>
+                    <p><a href="#about">About Us</a></p>
+                </div>
+
+                <div class="col-6 col-lg-2">
+                    <h5 class="text-white">Help</h5>
+                    <p><a href="#contact">Contact</a></p>
+                    <p><a href="#contact">Get a Quote</a></p>
+                    <p><a href="#">FAQ</a></p>
+                </div>
+
+                <div class="col-lg-3">
+                    <h5 class="text-white">Contact</h5>
+
+                    <p>
+                        <i class="bi bi-telephone"></i>
+                        <a href="tel:+919970562198">+91 99705 62198</a>
+                    </p>
+
+                    <p>
+                        <i class="bi bi-telephone"></i>
+                        <a href="tel:+917776833345">+91 7776833345</a>
+                    </p>
+
+                    <p>
+                        <i class="bi bi-envelope"></i>
+                        <a href="mailto:gpackcorporate@gmail.com">
+                            gpackcorporate@gmail.com
+                        </a>
+                    </p>
+
+                    <p>
+                        <i class="bi bi-geo-alt"></i>
+                        Karvenagar, Pune, Maharashtra – 411052
+                    </p>
+
+                </div>
+            </div>
+
+            <hr class="mt-4">
+            <p class="text-center mb-0">© 2026 Gpack - Corporate Gifting. All Rights Reserved.</p>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    </footer>
+
+    <!-- Floating Social Media Buttons -->
+    <div class="floating-social">
+
+        <!-- WhatsApp -->
+        <a href="https://wa.me/919970562198" class="social-btn whatsapp-btn" target="_blank" rel="noopener noreferrer"
+            aria-label="Chat on WhatsApp">
+            <i class="bi bi-whatsapp"></i>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://www.instagram.com/gpack_corporate_gifting/" class="social-btn instagram-btn" target="_blank"
+            rel="noopener noreferrer" aria-label="Visit Instagram">
+            <i class="bi bi-instagram"></i>
+        </a>
+
+    </div>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+
+            const slider = document.getElementById("brandsSlider");
+            const track = document.getElementById("brandsTrack");
+
+            if (!slider || !track) return;
+
+            // Duplicate logos for continuous scrolling
+            track.innerHTML += track.innerHTML;
+
+            let autoScroll = true;
+            let isDragging = false;
+            let startX = 0;
+            let startScrollLeft = 0;
+            let animationFrame;
+
+            function moveSlider() {
+                if (autoScroll && !isDragging) {
+                    slider.scrollLeft += 0.6;
+
+                    if (slider.scrollLeft >= track.scrollWidth / 2) {
+                        slider.scrollLeft = 0;
+                    }
+                }
+
+                animationFrame = requestAnimationFrame(moveSlider);
+            }
+
+            slider.addEventListener("pointerdown", function (e) {
+                isDragging = true;
+                autoScroll = false;
+                startX = e.clientX;
+                startScrollLeft = slider.scrollLeft;
+                slider.setPointerCapture(e.pointerId);
+            });
+
+            slider.addEventListener("pointermove", function (e) {
+                if (!isDragging) return;
+
+                const distance = e.clientX - startX;
+                slider.scrollLeft = startScrollLeft - distance;
+            });
+
+            function stopDragging() {
+                isDragging = false;
+                autoScroll = true;
+            }
+
+            slider.addEventListener("pointerup", stopDragging);
+            slider.addEventListener("pointercancel", stopDragging);
+            slider.addEventListener("lostpointercapture", stopDragging);
+
+            moveSlider();
+
+        });
+    </script>
+
+</body>
+
+</html>
